@@ -2,7 +2,7 @@
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;📃 Rules
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚠️ [Reporting problems and suggesting features](https://github.com/denis0001-dev/AIP-Website/wiki/Reporting-problems-or-suggesting-a-feature)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚠️ [Opening issues](https://github.com/denis0001-dev/AIP-Website/wiki/Reporting-problems-or-suggesting-a-feature)
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;⚙️ Guides
 <br/>
